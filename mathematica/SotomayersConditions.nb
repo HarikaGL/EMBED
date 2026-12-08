@@ -1,0 +1,746 @@
+Notebook[{Cell[
+CellGroupData[{Cell[
+TextData[{StyleBox["Sotomayer's",FontFamily -> "Arial",
+FontSize -> 16,FontWeight -> "Bold"],StyleBox[" ",FontFamily -> "Arial",FontSize -> 16,
+FontWeight -> "Bold"],StyleBox["therom",FontFamily -> "Arial",FontSize -> 16,FontWeight -> "Bold"],StyleBox[
+" ",FontFamily -> "Arial",FontSize -> 16,FontWeight -> "Bold"],StyleBox["conditions",
+FontFamily -> "Arial",FontSize -> 16,FontWeight -> "Bold"],StyleBox[" ",FontFamily -> "Arial",
+FontSize -> 16,FontWeight -> "Bold"],StyleBox["for",FontFamily -> "Arial",FontSize -> 16,
+FontWeight -> "Bold"],StyleBox[" ",FontFamily -> "Arial",FontSize -> 16,FontWeight -> "Bold"],StyleBox[
+"SN",FontFamily -> "Arial",FontSize -> 16,FontWeight -> "Bold"],StyleBox[RowBox[{StyleBox[
+",",FontFamily -> "Arial",FontSize -> 16,FontWeight -> "Bold"],StyleBox[" ",FontFamily -> "Arial",
+FontSize -> 16,FontWeight -> "Bold"]}]],StyleBox["SNTC",FontFamily -> "Arial",FontSize -> 16,
+FontWeight -> "Bold"],StyleBox[" ",FontFamily -> "Arial",FontSize -> 16,FontWeight -> "Bold"],StyleBox[
+"and",FontFamily -> "Arial",FontSize -> 16,FontWeight -> "Bold"],StyleBox[" ",FontFamily -> "Arial",
+FontSize -> 16,FontWeight -> "Bold"],StyleBox["PF",FontFamily -> "Arial",FontSize -> 16,
+FontWeight -> "Bold"]}],"Title",CellChangeTimes -> {3944367987.5618744`,{3944369481.1085224`,3944369482.113779`},{3944369515.697775`,3944369538.7943153`},{3944369571.9336586`,3944369572.804163`},3944369645.439474`,{3944369686.786207`,3944369703.458807`}},
+ExpressionUUID -> "91944d8a-b900-5842-9159-d7a3c40d7da9"],Cell[
+CellGroupData[{Cell[
+BoxData[
+RowBox[{RowBox[{"(*",RowBox[{"SNTC"," ","BP"}],"*)"}],"\n",RowBox[{RowBox[{RowBox[
+{"ATOTp"," ","="," ",RowBox[{"Solve","[",RowBox[{RowBox[{"ATOT","==","84.842105"}],",","ATOT"}],"]"}]}],";",RowBox[
+{"ssbp"," ","="," ",RowBox[{"Solve","[",RowBox[{RowBox[{"APP","==","5.368421"}],",","APP"}],"]"}]}],";",RowBox[
+{"k4","=","0.2"}],";"," ",RowBox[{"km5"," ","=","5.1"}],";"}],"\n",RowBox[{"(*",RowBox[
+{"SNTC"," ","LP"}],"*)"}],"\n",RowBox[{"(*",RowBox[{RowBox[{"ATOTp"," ","="," ",RowBox[
+{"Solve","[",RowBox[{RowBox[{"ATOT","==","60.10182"}],",","ATOT"}],"]"}]}],";",RowBox[
+{"ssbp"," ","="," ",RowBox[{"Solve","[",RowBox[{RowBox[{"APP","==","16.89301521"}],",","APP"}],"]"}]}],";",RowBox[
+{"k4","=","0.2"}],";"," ",RowBox[{"km5"," ","=","5.1"}]}],"*)"}]," ","\n","\n",RowBox[
+{"(*",RowBox[{"SN"," ","LP1"}],"*)"}],"\n",RowBox[{"(*",RowBox[{RowBox[{"ATOTp"," ","="," ",RowBox[
+{"Solve","[",RowBox[{RowBox[{"ATOT","==","60.962713"}],",","ATOT"}],"]"}]}],";",RowBox[
+{"ssbp"," ","="," ",RowBox[{"Solve","[",RowBox[{RowBox[{"APP","==","6.525666"}],",","APP"}],"]"}]}],";",RowBox[
+{"k4","=","0.21"}],";"," ",RowBox[{"km5"," ","=","5.1"}]}],"*)"}]," ","\n",RowBox[
+{"(*",RowBox[{"SN"," ","LP2"}],"*)"}],"\n",RowBox[{"(*",RowBox[{RowBox[{"ATOTp"," ","="," ",RowBox[
+{"Solve","[",RowBox[{RowBox[{"ATOT","==","56.455033"}],",","ATOT"}],"]"}]}],";",RowBox[
+{"ssbp"," ","="," ",RowBox[{"Solve","[",RowBox[{RowBox[{"APP","==","14.919076"}],",","APP"}],"]"}]}],";",RowBox[
+{"k4","=","0.21"}],";"," ",RowBox[{"km5"," ","=","5.1"}]}],"*)"}]," ","\n","\n",RowBox[
+{"(*",RowBox[{"PF"," ","BP"}],"*)"}],"\n",RowBox[{"(*",RowBox[{RowBox[{"ATOTp"," ","="," ",RowBox[
+{"Solve","[",RowBox[{RowBox[{"ATOT","==","133.263158"}],",","ATOT"}],"]"}]}],";",RowBox[
+{"ssbp"," ","="," ",RowBox[{"Solve","[",RowBox[{RowBox[{"APP","==","53.789474"}],",","APP"}],"]"}]}],";",RowBox[
+{"k4","=","0.2"}],";"," ",RowBox[{"km5"," ","=","51.1"}]}],"*)"}],"\n"}]}]],"Input",
+ExpressionUUID -> "ce89922f-102d-488b-9e2d-03c02b27f749"],Cell[
+BoxData["5.1`",StandardForm],
+"Output",CellLabel -> "Out[1]= ",ExpressionUUID -> "115e5409-8b50-41eb-91f5-5679dbc00593"]},
+Open],ExpressionUUID -> "763def73-b4ca-463d-a454-e9fb71cd0851"],Cell[
+BoxData[{RowBox[
+{"\[IndentingNewLine]"," ",RowBox[{RowBox[{"KTOT","=","100"}],";",RowBox[{"PTOT","=","100"}],";"}]}],"\n",RowBox[
+{RowBox[{"km1","=","50.5"}],";",RowBox[{"km3","=","500"}],";",RowBox[{"km7","=","500"}],";",RowBox[
+{"k2","=","0.01"}],";"}],"\n",RowBox[{RowBox[{RowBox[{"k6","=","0.01"}],";",RowBox[
+{"k8","=","0.2"}],";"}],"  ","\[IndentingNewLine]"}]}],"Input",CellChangeTimes -> {{3942892386.771591`,3942892420.77017`},{3942892475.4078255`,3942892479.528`},3942892519.3195`,{3942892553.5942745`,3942892569.244524`},{3942896263.805582`,3942896273.6649704`},{3942896451.4004345`,3942896499.549608`},{3942896634.491642`,3942896678.203436`},{3942896725.8629894`,3942896746.71587`},{3942896900.080204`,3942896918.8108177`},{3942897243.0992126`,3942897286.066551`},{3942897317.054308`,3942897324.6131763`},3942897403.805094`,3942898043.7299004`,{3942898689.0523777`,3942898699.1375427`},{3942898929.9287796`,3942898934.7099247`},{3942981643.077532`,3942981684.7868195`},{3942981796.1002636`,3942981835.7950287`},{3942981871.0521927`,3942981894.8408985`},{3942981953.685911`,3942981955.044388`},3942996085.6458263`,{3942996314.66634`,3942996315.4924755`},{3942997268.0665417`,3942997275.6143417`},{3942997340.3168793`,3942997350.4913864`},3942997392.470888`,{3942997541.128601`,3942997547.428091`},{3942997580.963253`,3942997595.7246876`},{3944364965.6270313`,3944364970.046461`},{3944365003.435545`,3944365005.932827`},{3944365071.0399647`,3944365075.37117`},{3944365140.3077526`,3944365142.307045`},{3944365293.3812504`,3944365314.907196`},3944365442.386997`,{3944365552.8337173`,3944365577.7558384`},{3944366033.78776`,3944366039.319002`},{3944366070.35655`,3944366074.0243073`},{3944366132.004431`,3944366133.7071304`},{3944366197.044626`,3944366200.5859127`},{3944367955.674923`,3944368188.804659`},{3944368225.1160564`,3944368234.7720623`},{3944369460.048107`,3944369477.603552`},{3944369712.0350113`,3944369713.4247684`},{3944369851.566929`,3944369875.266323`},{3944370152.491625`,3944370162.7640114`},{3944370453.7724113`,3944370470.0432587`},{3944370994.1397533`,3944371021.4543896`},{3944371083.1115017`,3944371098.1872234`},{3944371412.594263`,3944371436.1217403`},3944371559.350212`,{3944371603.779274`,3944371603.971081`},{3944373134.1304665`,3944373149.122534`},{3944377003.330757`,3944377011.68219`},{3944377073.9949913`,3944377485.698826`},{3944377525.6028347`,3944377782.9621086`},{3944377813.9456825`,3944377893.401623`},3945561050.5376263`},
+CellLabel -> "In[2]:= ",ExpressionUUID -> "089d9ea6-743c-3e42-b6ea-b194970045cb"],Cell[
+BoxData[
+{RowBox[{RowBox[{"v1",":=",RowBox[{RowBox[{"(",RowBox[{"k2","*","KTOT","*",RowBox[
+{"A","/","km1"}]}],")"}],"/",RowBox[{"(",RowBox[{"1","+",RowBox[{RowBox[{"(",RowBox[
+{"ATOT","-","A","-","APP"}],")"}],"/","km3"}],"+",RowBox[{"A","/","km1"}]}],")"}]}]}],";"}],"\n",RowBox[
+{RowBox[{RowBox[{"v3",":=",RowBox[{RowBox[{"(",RowBox[{"k8","*","PTOT","*",RowBox[
+{RowBox[{"(",RowBox[{"ATOT","-","A","-","APP"}],")"}],"/","km7"}]}],")"}],"/",RowBox[
+{"(",RowBox[{"1","+",RowBox[{"APP","/","km5"}],"+",RowBox[{RowBox[{"(",RowBox[{"ATOT","-","A","-","APP"}],")"}],"/","km7"}]}],")"}]}]}],";"}],"\[IndentingNewLine]",RowBox[
+{"MsolA",":="," ",RowBox[{"Quiet","[",RowBox[{"Solve","[",RowBox[{RowBox[{RowBox[
+{"v1","-","v3"}],"==","0"}],",","A"}],"]"}],"]"}]}],"\[IndentingNewLine]",RowBox[
+{"v2",":=",RowBox[{RowBox[{"(",RowBox[{"k4","*","KTOT","*",RowBox[{RowBox[{"(",RowBox[
+{"ATOT","-","A","-","APP"}],")"}],"/","km3"}]}],")"}],"/",RowBox[{"(",RowBox[{"1","+",RowBox[
+{"A","/","km1"}],"+",RowBox[{RowBox[{"(",RowBox[{"ATOT","-","A","-","APP"}],")"}],"/","km3"}]}],")"}]}]}]}],"\n",RowBox[
+{"v4",":=",RowBox[{RowBox[{"(",RowBox[{"k6","*","PTOT","*",RowBox[{"APP","/","km5"}]}],")"}],"/",RowBox[
+{"(",RowBox[{"1","+",RowBox[{RowBox[{"(",RowBox[{"ATOT","-","A","-","APP"}],")"}],"/","km7"}],"+",RowBox[
+{"APP","/","km5"}]}],")"}]," "}]}]}],"Input",CellChangeTimes -> {3944370244.779154`,3944371585.755268`,{3944371677.9855156`,3944371683.0904236`}},
+CellLabel -> "In[5]:= ",ExpressionUUID -> "a348d4cb-51b3-fa40-81db-87de79d9e8f4"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{RowBox[{"MsolA","[",RowBox[{"[","2","]"}],"]"}],"//","Simplify"}]],
+"Input",CellChangeTimes -> {{3.944365091240574`*^9,3.9443650938586063`*^9},3.9443698422147865`*^9,{3.944369927074623`*^9,3.9443699307625294`*^9},{3.944371641572832`*^9,3.944371672840315`*^9},{3.9443735058493614`*^9,3.944373639106764`*^9},{3.9443736837076206`*^9,3.944373695716009`*^9},{3.9443740315891113`*^9,3.9443740610427494`*^9},{3.944374092596781`*^9,3.9443742397463894`*^9},{3.9443742787211323`*^9,3.944374345811449`*^9},{3.9443769806578465`*^9,3.9443769839700584`*^9}},
+CellLabel -> "In[10]:= ",ExpressionUUID -> "714da86a-d9a9-b141-b512-abe2c00d5893"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"A","\[Rule]",RowBox[{RowBox[{"-","44.464075382803294`"}],"-",RowBox[
+{"3.3274209566040787`"," ","APP"}],"+",RowBox[{"0.4405182567726737`"," ","ATOT"}],"+",RowBox[
+{"0.000577380539966281`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}]}]}],"}"}],StandardForm],"Output",CellLabel -> "Out[10]= ",ExpressionUUID -> "8f84bd99-c84f-4dcd-9ef4-c928fb2b8dbf"]},
+Open],ExpressionUUID -> "313d3160-a335-46a9-9da9-95122592598b"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{RowBox[{"eqnAPP","[","APP_","]"}]," ","=",RowBox[{RowBox[{RowBox[
+{"N","[",RowBox[{"v2","-","v4"}],"]"}]," ","/.",RowBox[{"MsolA","[",RowBox[{"[","2","]"}],"]"}]}]," ","//","Simplify"}]}]],
+"Input",CellLabel -> "In[11]:= ",ExpressionUUID -> "922d7a5e-5047-4d78-bee2-345c61e6953c"],Cell[
+BoxData[
+FractionBox[RowBox[{RowBox[{"-","1.7649766852057843`*^11"}],"-",RowBox[{"2.66147723541713`*^9"," ",SuperscriptBox[
+"APP","2"]}],"-",RowBox[{"4.219580022246941`*^6"," ",SuperscriptBox["ATOT","2"]}],"+",RowBox[
+{"2.2918798665183536`*^6"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}],"+",RowBox[{"ATOT"," ",RowBox[{"(",RowBox[{RowBox[{"-","2.357704948164627`*^9"}],"+",RowBox[
+{"4354.571746384873`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{"APP"," ",RowBox[{"(",RowBox[{RowBox[{"-","3.677013938776418`*^10"}],"-",RowBox[
+{"2.0330318456062296`*^8"," ","ATOT"}],"+",RowBox[{"569445.4282536153`"," ",SqrtBox[
+RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox[
+"APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}]}],RowBox[{RowBox[{"(",RowBox[
+{RowBox[{"-","942989.9999999999`"}],"-",RowBox[{"173831.00000000003`"," ","APP"}],"-",RowBox[
+{"969.0000000000001`"," ","ATOT"}],"+",RowBox[{"1.`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[
+{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox["APP",
+"2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]," ",RowBox[{"(",RowBox[
+{RowBox[{"20280.300333704123`","\[VeryThinSpace]"}],"-",RowBox[{"5957.540600667408`"," ","APP"}],"+",RowBox[
+{"957.5406006674083`"," ","ATOT"}],"+",RowBox[{"1.`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[
+{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox["APP",
+"2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}]],StandardForm],"Output",
+CellLabel -> "Out[11]= ",ExpressionUUID -> "dc462299-a862-4a57-8124-fa8e9e14ced2"]},
+Open],ExpressionUUID -> "8adaf3ad-e7b2-4726-9ec3-baf62cb04005"],Cell[
+BoxData[RowBox[
+{"\n",RowBox[{"(*",RowBox[{"SolAPP"," ","="," ",RowBox[{"NSolve","[",RowBox[{RowBox[
+{RowBox[{"eqnAPP","[","APP","]"}],"==","0"}],",","APP",",","Reals",",",RowBox[{"MaxRoots","\[Rule]","6"}]}],"]"}]}]," ","*)"}]}]],
+"Input",CellLabel -> "In[12]:= ",ExpressionUUID -> "23aaae5b-527b-4d21-bdfa-699de002842b"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox[StyleBox["Jacobian",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox[" ",FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox["by",FontWeight -> Bold],
+FontSize -> 18],StyleBox[StyleBox[" ",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox["substituting",FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox[" ",
+FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox["the",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox[" ",FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox["parameters",FontWeight -> Bold],
+FontSize -> 18],StyleBox[StyleBox[" ",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox["except",FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox[" ",FontWeight -> Bold],
+FontSize -> 18],StyleBox[StyleBox["the",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox[" ",FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox["bifurcation",
+FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox[" ",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox["parameter",FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox[" ",FontWeight -> Bold],
+FontSize -> 18],StyleBox[StyleBox["ATOT",FontWeight -> Bold],FontSize -> 18]}],"Subtitle",
+ExpressionUUID -> "6e0def41-0cf1-4fd6-91cb-0f2d99bca1d7"],Cell[
+CellGroupData[{Cell[
+BoxData[
+RowBox[{"DF"," ","="," ",RowBox[{RowBox[{"D","[",RowBox[{RowBox[{"eqnAPP","[","APP","]"}],",","APP"}],"]"}],"//","Simplify"}]}]],
+"Input",CellLabel -> "In[13]:= ",ExpressionUUID -> "8584193a-f396-4132-a57d-108580ce5b68"],Cell[
+BoxData[
+FractionBox[RowBox[{RowBox[{"-","1.3808460181845145`*^26"}],"+",RowBox[{"5.125008854282538`*^6"," ",SuperscriptBox[
+"APP","4"]}],"-",RowBox[{"8.353757101398519`*^15"," ",SuperscriptBox["ATOT","4"]}],"+",RowBox[
+{"3.072313223196942`*^20"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}],"+",RowBox[{SuperscriptBox["ATOT","2"]," ",RowBox[{"(",RowBox[
+{RowBox[{"-","1.5016063858363203`*^22"}],"-",RowBox[{"2.7381336321363933`*^17"," ",SqrtBox[
+RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox[
+"APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{SuperscriptBox[
+"APP","3"]," ",RowBox[{"(",RowBox[{RowBox[{"-","2.1439553004329015`*^23"}],"-",RowBox[
+{"4.0158398493813925`*^21"," ","ATOT"}],"+",RowBox[{"1494.5161996402258`"," ",SqrtBox[
+RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox[
+"APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{SuperscriptBox[
+"ATOT","3"]," ",RowBox[{"(",RowBox[{RowBox[{"-","2.916212552931493`*^20"}],"+",RowBox[
+{"8.621008360576864`*^12"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{"ATOT"," ",RowBox[{"(",RowBox[{RowBox[{"-","3.3579863635131285`*^24"}],"+",RowBox[
+{"8.632900201807889`*^18"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{SuperscriptBox["APP","2"]," ",RowBox[{"(",RowBox[
+{RowBox[{"-","5.180492311187224`*^24"}],"+",RowBox[{"5.275264576217143`*^20"," ",SuperscriptBox[
+"ATOT","2"]}],"+",RowBox[{"2.805092737790236`*^19"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[
+{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox["APP",
+"2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}],"+",RowBox[{"ATOT"," ",RowBox[{"(",RowBox[
+{RowBox[{"-","9.782040657503821`*^22"}],"+",RowBox[{"6.963715350685964`*^17"," ",SqrtBox[
+RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox[
+"APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}]}],")"}]}],"+",RowBox[
+{"APP"," ",RowBox[{"(",RowBox[{RowBox[{"-","3.841288807553127`*^25"}],"-",RowBox[
+{"1.4910564832237276`*^18"," ",SuperscriptBox["ATOT","3"]}],"+",RowBox[{"3.672354957836376`*^20"," ",SqrtBox[
+RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox[
+"APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}],"+",RowBox[{SuperscriptBox["ATOT",
+"2"]," ",RowBox[{"(",RowBox[{"9.006198225609625`*^21","+",RowBox[{"1.5824043230432035`*^15"," ",SqrtBox[
+RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox[
+"APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{"ATOT"," ",RowBox[
+{"(",RowBox[{RowBox[{"-","5.388535056875541`*^23"}],"+",RowBox[{"1.1256863974785114`*^19"," ",SqrtBox[
+RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox[
+"APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}]}],")"}]}]}],RowBox[{SqrtBox[
+RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox[
+"APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]," ",SuperscriptBox[RowBox[{"(",RowBox[
+{RowBox[{"942989.9999999999`","\[VeryThinSpace]"}],"+",RowBox[{"173831.00000000003`"," ","APP"}],"+",RowBox[
+{"969.0000000000001`"," ","ATOT"}],"-",RowBox[{"1.`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[
+{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox["APP",
+"2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}],"2"]," ",SuperscriptBox[
+RowBox[{"(",RowBox[{RowBox[{"20280.300333704123`","\[VeryThinSpace]"}],"-",RowBox[
+{"5957.540600667408`"," ","APP"}],"+",RowBox[{"957.5406006674083`"," ","ATOT"}],"+",RowBox[
+{"1.`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}]}],")"}],"2"]}]],StandardForm],"Output",CellLabel -> "Out[13]= ",
+ExpressionUUID -> "238f3cdf-c80b-4f31-9024-9ca070243c1e"]},Open],ExpressionUUID -> "ed519404-2d0e-4db8-ab0b-d142a54ba3f1"],Cell[
+BoxData[
+RowBox[{"(*",RowBox[{"solBIG"," ","="," ",RowBox[{"SolAPP","/.","ATOTp"}]}],"*)"}]],
+"Input",CellLabel -> "In[14]:= ",ExpressionUUID -> "20502e75-3750-4978-80a6-bb2aa7b817f9"],Cell[
+BoxData[
+RowBox[{"(*",RowBox[{"ssbp"," ","="," ",RowBox[{"solBIG","[",RowBox[{"[",RowBox[{"1",",","3"}],"]"}],"]"}]}],"*)"}]],
+"Input",CellLabel -> "In[15]:= ",ExpressionUUID -> "06b3bdaf-807f-4cb9-8f7c-8e5562c4a889"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"DFss"," ","="," ",RowBox[{"DF","/.","ssbp"}]}]],"Input",CellLabel -> "In[16]:= ",
+ExpressionUUID -> "004c36f9-11d8-4e96-9d3e-6bc135a019a8"],Cell[
+BoxData[RowBox[{"{",FractionBox[
+RowBox[{RowBox[{"-","1.3808460181845145`*^26"}],"-",RowBox[{"8.353757101398519`*^15"," ",SuperscriptBox[
+"ATOT","4"]}],"+",RowBox[{"3.072313223196942`*^20"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}],"+",RowBox[{SuperscriptBox["ATOT","2"]," ",RowBox[{"(",RowBox[{RowBox[
+{"-","1.5016063858363203`*^22"}],"-",RowBox[{"2.7381336321363933`*^17"," ",SqrtBox[
+RowBox[{"1.0705185541444616`*^10","+",RowBox[{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{"154.71759276687567`"," ",RowBox[
+{"(",RowBox[{RowBox[{"-","2.1439553004329015`*^23"}],"-",RowBox[{"4.0158398493813925`*^21"," ","ATOT"}],"+",RowBox[
+{"1494.5161996402258`"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{SuperscriptBox[
+"ATOT","3"]," ",RowBox[{"(",RowBox[{RowBox[{"-","2.916212552931493`*^20"}],"+",RowBox[
+{"8.621008360576864`*^12"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}]}],"+",RowBox[{"ATOT"," ",RowBox[{"(",RowBox[{RowBox[{"-","3.3579863635131285`*^24"}],"+",RowBox[
+{"8.632900201807889`*^18"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}]}],"+",RowBox[{"28.819944033240997`"," ",RowBox[{"(",RowBox[{RowBox[
+{"-","5.180492311187224`*^24"}],"+",RowBox[{"5.275264576217143`*^20"," ",SuperscriptBox[
+"ATOT","2"]}],"+",RowBox[{"2.805092737790236`*^19"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}],"+",RowBox[{"ATOT"," ",RowBox[{"(",RowBox[{RowBox[{"-","9.782040657503821`*^22"}],"+",RowBox[
+{"6.963715350685964`*^17"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}]}]}],")"}]}],"+",RowBox[{"5.368421`"," ",RowBox[{"(",RowBox[{RowBox[
+{"-","3.841288807553127`*^25"}],"-",RowBox[{"1.4910564832237276`*^18"," ",SuperscriptBox[
+"ATOT","3"]}],"+",RowBox[{"3.672354957836376`*^20"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}],"+",RowBox[{SuperscriptBox["ATOT","2"]," ",RowBox[{"(",RowBox[{"9.006198225609625`*^21","+",RowBox[
+{"1.5824043230432035`*^15"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}]}],"+",RowBox[{"ATOT"," ",RowBox[{"(",RowBox[{RowBox[{"-","5.388535056875541`*^23"}],"+",RowBox[
+{"1.1256863974785114`*^19"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}]}]}],")"}]}]}],RowBox[{SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]," ",SuperscriptBox[RowBox[{"(",RowBox[{"1.876187990851`*^6","+",RowBox[
+{"969.0000000000001`"," ","ATOT"}],"-",RowBox[{"1.`"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}],"2"]," ",SuperscriptBox[RowBox[{"(",RowBox[{RowBox[{"-","11702.285735271405`"}],"+",RowBox[
+{"957.5406006674083`"," ","ATOT"}],"+",RowBox[{"1.`"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}],"2"]}]],"}"}],StandardForm],"Output",CellLabel -> "Out[16]= ",
+ExpressionUUID -> "329b974d-8499-4c27-8f72-fa35532b17e0"]},Open],ExpressionUUID -> "d3f13edb-0638-4647-a41f-f606ee3ceaae"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"\n",RowBox[{"DFssmat"," ","="," ",RowBox[{"DFss","//","MatrixForm"}]}]}]],
+"Input",CellLabel -> "In[17]:= ",ExpressionUUID -> "b98b0605-c9a6-4616-b987-6b40aec109af"],Cell[
+BoxData[
+TagBox[RowBox[{"(","\[NoBreak]",TagBox[GridBox[{{FractionBox[RowBox[{RowBox[{"-","1.3808460181845145`*^26"}],"-",RowBox[
+{"8.353757101398519`*^15"," ",SuperscriptBox["ATOT","4"]}],"+",RowBox[{"3.072313223196942`*^20"," ",SqrtBox[
+RowBox[{"1.0705185541444616`*^10","+",RowBox[{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}],"+",RowBox[{SuperscriptBox["ATOT",
+"2"]," ",RowBox[{"(",RowBox[{RowBox[{"-","1.5016063858363203`*^22"}],"-",RowBox[{"2.7381336321363933`*^17"," ",SqrtBox[
+RowBox[{"1.0705185541444616`*^10","+",RowBox[{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{"154.71759276687567`"," ",RowBox[
+{"(",RowBox[{RowBox[{"-","2.1439553004329015`*^23"}],"-",RowBox[{"4.0158398493813925`*^21"," ","ATOT"}],"+",RowBox[
+{"1494.5161996402258`"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{SuperscriptBox[
+"ATOT","3"]," ",RowBox[{"(",RowBox[{RowBox[{"-","2.916212552931493`*^20"}],"+",RowBox[
+{"8.621008360576864`*^12"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}]}],"+",RowBox[{"ATOT"," ",RowBox[{"(",RowBox[{RowBox[{"-","3.3579863635131285`*^24"}],"+",RowBox[
+{"8.632900201807889`*^18"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}]}],"+",RowBox[{"28.819944033240997`"," ",RowBox[{"(",RowBox[{RowBox[
+{"-","5.180492311187224`*^24"}],"+",RowBox[{"5.275264576217143`*^20"," ",SuperscriptBox[
+"ATOT","2"]}],"+",RowBox[{"2.805092737790236`*^19"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}],"+",RowBox[{"ATOT"," ",RowBox[{"(",RowBox[{RowBox[{"-","9.782040657503821`*^22"}],"+",RowBox[
+{"6.963715350685964`*^17"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}]}]}],")"}]}],"+",RowBox[{"5.368421`"," ",RowBox[{"(",RowBox[{RowBox[
+{"-","3.841288807553127`*^25"}],"-",RowBox[{"1.4910564832237276`*^18"," ",SuperscriptBox[
+"ATOT","3"]}],"+",RowBox[{"3.672354957836376`*^20"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}],"+",RowBox[{SuperscriptBox["ATOT","2"]," ",RowBox[{"(",RowBox[{"9.006198225609625`*^21","+",RowBox[
+{"1.5824043230432035`*^15"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}]}],"+",RowBox[{"ATOT"," ",RowBox[{"(",RowBox[{RowBox[{"-","5.388535056875541`*^23"}],"+",RowBox[
+{"1.1256863974785114`*^19"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}]}]}],")"}]}]}],RowBox[{SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]," ",SuperscriptBox[RowBox[{"(",RowBox[{"1.876187990851`*^6","+",RowBox[
+{"969.0000000000001`"," ","ATOT"}],"-",RowBox[{"1.`"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}],"2"]," ",SuperscriptBox[RowBox[{"(",RowBox[{RowBox[{"-","11702.285735271405`"}],"+",RowBox[
+{"957.5406006674083`"," ","ATOT"}],"+",RowBox[{"1.`"," ",SqrtBox[RowBox[{"1.0705185541444616`*^10","+",RowBox[
+{"9.875039237238005`*^6"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox["ATOT",
+"2"]}]}]]}]}],")"}],"2"]}]]}},RowSpacings -> 1,ColumnAlignments -> Center,ColumnAlignments -> Left],
+Column],"\[NoBreak]",")"}],Function[BoxForm`e$,MatrixForm[BoxForm`e$]]],StandardForm],
+"Output",CellLabel -> "Out[17]//MatrixForm= ",ExpressionUUID -> "bff41f88-3675-4ebf-b13e-75fbc6d20ed4"]},
+Open],ExpressionUUID -> "0f45f5c2-1c41-4c29-abf1-dd337b0c0191"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"eigen1"," ","="," ",RowBox[{RowBox[{"DF","/.","ssbp"}],"/.","ATOTp"}]}]],
+"Input",CellLabel -> "In[18]:= ",ExpressionUUID -> "44e0bae6-fc48-4c75-91d3-97a504b6ce4e"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"{",RowBox[{"-","4.489215442142397`*^-10"}],"}"}],"}"}],StandardForm],
+"Output",CellLabel -> "Out[18]= ",ExpressionUUID -> "67d3d845-16a6-44f9-a012-4c1cfd5e3247"]},
+Open],ExpressionUUID -> "07b4c613-bc0c-4e2a-b074-b0f400f6bcfb"],Cell[
+BoxData[""],
+"Input",CellLabel -> "In[19]:= ",ExpressionUUID -> "219f1cb6-f92f-45d3-afc8-d98aba298558"]},
+Open],ExpressionUUID -> "b7a22d06-9e75-407e-92d3-dd9d0988b8f9"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox["Eigen",FontSize -> 18,FontWeight -> Bold],StyleBox[" ",
+FontSize -> 18,FontWeight -> Bold],StyleBox["vector",FontSize -> 18,FontWeight -> Bold],StyleBox[
+" ",FontSize -> 18,FontWeight -> Bold],StyleBox["corresponding",FontSize -> 18,FontWeight -> Bold],StyleBox[
+" ",FontSize -> 18,FontWeight -> Bold],StyleBox["to",FontSize -> 18,FontWeight -> Bold],StyleBox[
+" ",FontSize -> 18,FontWeight -> Bold],StyleBox["eigen",FontSize -> 18,FontWeight -> Bold],StyleBox[
+" ",FontSize -> 18,FontWeight -> Bold],StyleBox["value",FontSize -> 18,FontWeight -> Bold],StyleBox[
+RowBox[{StyleBox[" ",FontSize -> 18,FontWeight -> Bold],StyleBox["=",FontSize -> 18,
+FontWeight -> Bold],StyleBox[" ",FontSize -> 18,FontWeight -> Bold]}]],StyleBox["0",
+FontSize -> 18,FontWeight -> Bold],StyleBox[" ",FontSize -> 18,FontWeight -> Bold]}],
+"Subtitle",ExpressionUUID -> "aded6841-e9e7-43b5-b232-9b52b747d52f"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"W"," ","="," ",RowBox[{"{","1","}"}]}]],"Input",CellLabel -> "In[20]:= ",
+ExpressionUUID -> "afdee05c-fa6c-4051-b014-83817638e644"],Cell[
+BoxData[RowBox[{"{","1","}"}],
+StandardForm],"Output",CellLabel -> "Out[20]= ",ExpressionUUID -> "b05ab319-b14e-426d-9b68-6516fd1a5342"]},
+Open],ExpressionUUID -> "313b73e3-1e5d-42d9-ba8f-6fa36569c0a7"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"V"," ","="," ",RowBox[{"{","1","}"}]}]],"Input",CellLabel -> "In[21]:= ",
+ExpressionUUID -> "03353ffa-1b20-47ad-bafe-e2dd49874389"],Cell[
+BoxData[RowBox[{"{","1","}"}],
+StandardForm],"Output",CellLabel -> "Out[21]= ",ExpressionUUID -> "a948eee3-bdf4-4a3b-aed4-8dafb08bc9d8"]},
+Open],ExpressionUUID -> "266a96d1-cc7f-4e23-b6be-aee53b6edd5d"]},Open],ExpressionUUID -> "6792c356-85d5-45d3-b45c-993d2f4e844d"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox[StyleBox["Fp",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox["(",FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox["Xss",FontWeight -> Bold],
+FontSize -> 18],StyleBox[RowBox[{StyleBox[StyleBox[",",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox[" ",FontWeight -> Bold],FontSize -> 18]}]],StyleBox[StyleBox["ATOT",FontWeight -> Bold],
+FontSize -> 18],StyleBox[StyleBox[")",FontWeight -> Bold],FontSize -> 18]}],"Subtitle",
+ExpressionUUID -> "f4f1a11f-e586-468b-bf30-9bfd27281456"],Cell[
+CellGroupData[{Cell[
+BoxData[
+RowBox[{"Fr0"," ","="," ",RowBox[{"D","[",RowBox[{RowBox[{"eqnAPP","[","APP","]"}],",","ATOT"}],"]"}]}]],
+"Input",CellLabel -> "In[22]:= ",ExpressionUUID -> "df99be71-a1c8-490b-b92d-dfd218feb021"],Cell[
+BoxData[
+RowBox[{FractionBox[RowBox[{RowBox[{"-","2.357704948164627`*^9"}],"-",RowBox[{"8.439160044493882`*^6"," ","ATOT"}],"+",FractionBox[
+RowBox[{"1.1459399332591768`*^6"," ",RowBox[{"(",RowBox[{"6.091542`*^7","-",RowBox[
+{"9.507522`*^6"," ","APP"}],"+",RowBox[{"1.877922`*^6"," ","ATOT"}]}],")"}]}],SqrtBox[
+RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox[
+"APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]],"+",FractionBox[RowBox[{"2177.2858731924366`"," ","ATOT"," ",RowBox[
+{"(",RowBox[{"6.091542`*^7","-",RowBox[{"9.507522`*^6"," ","APP"}],"+",RowBox[{"1.877922`*^6"," ","ATOT"}]}],")"}]}],
+SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]],"+",RowBox[{"4354.571746384873`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[
+{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox["APP",
+"2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}],"+",RowBox[{"APP"," ",RowBox[{"(",RowBox[
+{RowBox[{"-","2.0330318456062296`*^8"}],"+",FractionBox[RowBox[{"284722.71412680764`"," ",RowBox[
+{"(",RowBox[{"6.091542`*^7","-",RowBox[{"9.507522`*^6"," ","APP"}],"+",RowBox[{"1.877922`*^6"," ","ATOT"}]}],")"}]}],
+SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]]}],")"}]}]}],RowBox[{RowBox[{"(",RowBox[{RowBox[{"-","942989.9999999999`"}],"-",RowBox[
+{"173831.00000000003`"," ","APP"}],"-",RowBox[{"969.0000000000001`"," ","ATOT"}],"+",RowBox[
+{"1.`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}]}],")"}]," ",RowBox[{"(",RowBox[{RowBox[{"20280.300333704123`","\[VeryThinSpace]"}],"-",RowBox[
+{"5957.540600667408`"," ","APP"}],"+",RowBox[{"957.5406006674083`"," ","ATOT"}],"+",RowBox[
+{"1.`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}]}],")"}]}]],"-",FractionBox[RowBox[{RowBox[{"(",RowBox[{RowBox[
+{"957.5406006674083`","\[VeryThinSpace]"}],"+",FractionBox[RowBox[{"0.5`"," ",RowBox[
+{"(",RowBox[{"6.091542`*^7","-",RowBox[{"9.507522`*^6"," ","APP"}],"+",RowBox[{"1.877922`*^6"," ","ATOT"}]}],")"}]}],
+SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]]}],")"}]," ",RowBox[{"(",RowBox[{RowBox[{"-","1.7649766852057843`*^11"}],"-",RowBox[
+{"2.66147723541713`*^9"," ",SuperscriptBox["APP","2"]}],"-",RowBox[{"4.219580022246941`*^6"," ",SuperscriptBox[
+"ATOT","2"]}],"+",RowBox[{"2.2918798665183536`*^6"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[
+{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox["APP",
+"2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}],"+",RowBox[{"ATOT"," ",RowBox[{"(",RowBox[
+{RowBox[{"-","2.357704948164627`*^9"}],"+",RowBox[{"4354.571746384873`"," ",SqrtBox[
+RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox[
+"APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{"APP"," ",RowBox[
+{"(",RowBox[{RowBox[{"-","3.677013938776418`*^10"}],"-",RowBox[{"2.0330318456062296`*^8"," ","ATOT"}],"+",RowBox[
+{"569445.4282536153`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}]}],")"}]}]}],")"}]}],RowBox[{RowBox[{"(",RowBox[{RowBox[{"-","942989.9999999999`"}],"-",RowBox[
+{"173831.00000000003`"," ","APP"}],"-",RowBox[{"969.0000000000001`"," ","ATOT"}],"+",RowBox[
+{"1.`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}]}],")"}]," ",SuperscriptBox[RowBox[{"(",RowBox[{RowBox[{"20280.300333704123`","\[VeryThinSpace]"}],"-",RowBox[
+{"5957.540600667408`"," ","APP"}],"+",RowBox[{"957.5406006674083`"," ","ATOT"}],"+",RowBox[
+{"1.`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}]}],")"}],"2"]}]],"-",FractionBox[RowBox[{RowBox[{"(",RowBox[{RowBox[
+{"-","969.0000000000001`"}],"+",FractionBox[RowBox[{"0.5`"," ",RowBox[{"(",RowBox[
+{"6.091542`*^7","-",RowBox[{"9.507522`*^6"," ","APP"}],"+",RowBox[{"1.877922`*^6"," ","ATOT"}]}],")"}]}],
+SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]]}],")"}]," ",RowBox[{"(",RowBox[{RowBox[{"-","1.7649766852057843`*^11"}],"-",RowBox[
+{"2.66147723541713`*^9"," ",SuperscriptBox["APP","2"]}],"-",RowBox[{"4.219580022246941`*^6"," ",SuperscriptBox[
+"ATOT","2"]}],"+",RowBox[{"2.2918798665183536`*^6"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[
+{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox["APP",
+"2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}],"+",RowBox[{"ATOT"," ",RowBox[{"(",RowBox[
+{RowBox[{"-","2.357704948164627`*^9"}],"+",RowBox[{"4354.571746384873`"," ",SqrtBox[
+RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox[
+"APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}],"+",RowBox[{"APP"," ",RowBox[
+{"(",RowBox[{RowBox[{"-","3.677013938776418`*^10"}],"-",RowBox[{"2.0330318456062296`*^8"," ","ATOT"}],"+",RowBox[
+{"569445.4282536153`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[{"7.0918458`*^8"," ","APP"}],"+",RowBox[
+{"3.3568561`*^7"," ",SuperscriptBox["APP","2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[
+{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[{"938961.`"," ",SuperscriptBox[
+"ATOT","2"]}]}]]}]}],")"}]}]}],")"}]}],RowBox[{SuperscriptBox[RowBox[{"(",RowBox[
+{RowBox[{"-","942989.9999999999`"}],"-",RowBox[{"173831.00000000003`"," ","APP"}],"-",RowBox[
+{"969.0000000000001`"," ","ATOT"}],"+",RowBox[{"1.`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[
+{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox["APP",
+"2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}],"2"]," ",RowBox[{"(",RowBox[
+{RowBox[{"20280.300333704123`","\[VeryThinSpace]"}],"-",RowBox[{"5957.540600667408`"," ","APP"}],"+",RowBox[
+{"957.5406006674083`"," ","ATOT"}],"+",RowBox[{"1.`"," ",SqrtBox[RowBox[{"5.9305401`*^9","+",RowBox[
+{"7.0918458`*^8"," ","APP"}],"+",RowBox[{"3.3568561`*^7"," ",SuperscriptBox["APP",
+"2"]}],"+",RowBox[{"6.091542`*^7"," ","ATOT"}],"-",RowBox[{"9.507522`*^6"," ","APP"," ","ATOT"}],"+",RowBox[
+{"938961.`"," ",SuperscriptBox["ATOT","2"]}]}]]}]}],")"}]}]]}],StandardForm],"Output",
+CellLabel -> "Out[22]= ",ExpressionUUID -> "bf69172b-5132-4484-988a-5ecc45b13c58"]},
+Open],ExpressionUUID -> "dce78118-c2db-4881-8891-0d78c3c1bff1"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"Fr0eq"," ","="," ",RowBox[{RowBox[{"Fr0","/.","ATOTp"}],"/.","ssbp"}]}]],
+"Input",CellLabel -> "In[23]:= ",ExpressionUUID -> "b2ae2fb6-82bf-4b7e-bc27-5412217119d5"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"{","4.402839970341459`*^-12","}"}],"}"}],StandardForm],"Output",
+CellLabel -> "Out[23]= ",ExpressionUUID -> "76c3c3b4-2e12-43a9-95a2-46b2dae66b7b"]},
+Open],ExpressionUUID -> "4eb399c6-9c08-4afe-bc69-5d3f523f3c65"]},Open],ExpressionUUID -> "aa155f51-0a07-467b-9c77-75703f6beaae"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox[StyleBox["DFp",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox["(",FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox["Xss",FontWeight -> Bold],
+FontSize -> 18],StyleBox[RowBox[{StyleBox[StyleBox[",",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox[" ",FontWeight -> Bold],FontSize -> 18]}]],StyleBox[StyleBox["ATOT",FontWeight -> Bold],
+FontSize -> 18],StyleBox[StyleBox[")",FontWeight -> Bold],FontSize -> 18]}],"Subtitle",
+ExpressionUUID -> "069dd7a8-7a57-47e3-ba78-cdc134ad42f1"],Cell[
+CellGroupData[{Cell[
+BoxData[
+RowBox[{"Fr1"," ","="," ",RowBox[{RowBox[{RowBox[{"D","[",RowBox[{"DFss",",","ATOT"}],"]"}]," ","/.","ssbp"}],"/.","ATOTp"}]}]],
+"Input",CellLabel -> "In[24]:= ",ExpressionUUID -> "e9292e93-23bb-4ea1-b0d1-cae239352359"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"{",RowBox[{"{","0.00018636837492153247`","}"}],"}"}],"}"}],StandardForm],
+"Output",CellLabel -> "Out[24]= ",ExpressionUUID -> "3b581910-b051-4541-a504-710fe89907b6"]},
+Open],ExpressionUUID -> "8e5196e5-ed97-4972-823c-f3f953bffe66"]},Open],ExpressionUUID -> "2a9642b7-2e48-49cf-9510-7befa682525f"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox["DFp",FontSize -> 18,FontWeight -> Bold],StyleBox["(",FontSize -> 18,
+FontWeight -> Bold],StyleBox["Xss",FontSize -> 18,FontWeight -> Bold],StyleBox[RowBox[
+{StyleBox[",",FontSize -> 18,FontWeight -> Bold],StyleBox[" ",FontSize -> 18,FontWeight -> Bold]}]],StyleBox[
+"ATOT",FontSize -> 18,FontWeight -> Bold],StyleBox[")",FontSize -> 18,FontWeight -> Bold],StyleBox[
+"V",FontSize -> 18,FontWeight -> Bold]}],"Subtitle",ExpressionUUID -> "7b73276c-9094-458d-9765-e85abb3c6dca"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"Fr1V"," ","="," ",RowBox[{"{",RowBox[{"Fr1",".",RowBox[{"Transpose","[","V","]"}]}],"}"}]}]],
+"Input",CellLabel -> "In[25]:= ",ExpressionUUID -> "e8fd8af7-6e17-4833-b765-e3be42195023"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"{",RowBox[{"{","0.00018636837492153247`","}"}],"}"}],"}"}],StandardForm],
+"Output",CellLabel -> "Out[25]= ",ExpressionUUID -> "bbdb928b-538e-4bbf-b079-aba41d7b746c"]},
+Open],ExpressionUUID -> "1db16c8e-615c-4615-8b73-ade443eab35b"]},Open],ExpressionUUID -> "a5dacf22-597e-47aa-a13d-012d0e91d7ce"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox[StyleBox["D2F",FontSize -> 18],FontWeight -> Bold],StyleBox[
+StyleBox["(",FontSize -> 18],FontWeight -> Bold],StyleBox[StyleBox["Xss",FontSize -> 18],
+FontWeight -> Bold],StyleBox[RowBox[{StyleBox[StyleBox[",",FontSize -> 18],FontWeight -> Bold],StyleBox[
+StyleBox[" ",FontSize -> 18],FontWeight -> Bold]}]],StyleBox[StyleBox["ATOT",FontSize -> 18],
+FontWeight -> Bold],StyleBox[StyleBox[")",FontSize -> 18],FontWeight -> Bold]}],"Subtitle",
+ExpressionUUID -> "c4a9e987-3fd1-40b4-abf8-e5a647909666"],Cell[
+CellGroupData[{Cell[
+BoxData[
+RowBox[{"D2Fa"," ","="," ",RowBox[{RowBox[{RowBox[{"D","[",RowBox[{RowBox[{"eqnAPP","[","APP","]"}],",",RowBox[
+{"{",RowBox[{"APP",",","2"}],"}"}]}],"]"}],"/.","ssbp"}],"/.","ATOTp"}]}]],"Input",
+CellLabel -> "In[26]:= ",ExpressionUUID -> "bd833eab-3033-4aad-b659-cbef2c24059d"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"{","0.007597667359879878`","}"}],"}"}],StandardForm],"Output",
+CellLabel -> "Out[26]= ",ExpressionUUID -> "710128a1-065a-4241-b378-ae0311df27b3"]},
+Open],ExpressionUUID -> "fca9fa8a-5e1f-4517-b8ea-430b81fd63dd"]},Open],ExpressionUUID -> "4bb0eae9-abe6-4dcb-bc08-4e249dae24ce"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox[StyleBox["(",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox["V",FontWeight -> Bold],FontSize -> 18],StyleBox[RowBox[{StyleBox[StyleBox[
+",",FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox[" ",FontWeight -> Bold],
+FontSize -> 18]}]],StyleBox[StyleBox["V",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox[")",FontWeight -> Bold],FontSize -> 18]}],"Subtitle",ExpressionUUID -> "2a025662-412e-47ae-9234-c92c82ab08c2"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"VV"," ","="," ",RowBox[{"{",RowBox[{"V",".","V"}],"}"}]}]],
+"Input",CellLabel -> "In[27]:= ",ExpressionUUID -> "1b2b8339-6171-4d90-abe7-c405abbb0c02"],Cell[
+BoxData[
+RowBox[{"{","1","}"}],StandardForm],"Output",CellLabel -> "Out[27]= ",ExpressionUUID -> "1b081da8-915e-496e-95ef-3f65930ec5dd"]},
+Open],ExpressionUUID -> "da00931b-6f68-460e-ab98-bc7cda3b794f"]},Open],ExpressionUUID -> "f10b1a25-2575-405b-a19a-48194bb6a4ac"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox[StyleBox["D2F",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox["(",FontWeight -> Bold],FontSize -> 18],StyleBox[StyleBox["Xss",FontWeight -> Bold],
+FontSize -> 18],StyleBox[RowBox[{StyleBox[StyleBox[",",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox[" ",FontWeight -> Bold],FontSize -> 18]}]],StyleBox[StyleBox["ATOT",FontWeight -> Bold],
+FontSize -> 18],StyleBox[RowBox[{StyleBox[StyleBox[")",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox["(",FontWeight -> Bold],FontSize -> 18]}]],StyleBox[StyleBox["V",FontWeight -> Bold],
+FontSize -> 18],StyleBox[RowBox[{StyleBox[StyleBox[",",FontWeight -> Bold],FontSize -> 18],StyleBox[
+StyleBox[" ",FontWeight -> Bold],FontSize -> 18]}]],StyleBox[StyleBox["V",FontWeight -> Bold],
+FontSize -> 18],StyleBox[StyleBox[")",FontWeight -> Bold],FontSize -> 18]}],"Subtitle",
+ExpressionUUID -> "fb352a55-cbae-48dd-ad6d-cdfe7df95bfc"],Cell[
+CellGroupData[{Cell[
+BoxData[
+RowBox[{"D2FVV"," ","="," ",RowBox[{"{",RowBox[{"D2Fa",".","VV"}],"}"}]}]],"Input",
+CellLabel -> "In[28]:= ",ExpressionUUID -> "f4275bdf-c707-4218-9a3a-18cc8f51414c"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"{","0.007597667359879878`","}"}],"}"}],StandardForm],"Output",
+CellLabel -> "Out[28]= ",ExpressionUUID -> "bc0c4d3b-9501-48f5-b71f-827124bb710d"]},
+Open],ExpressionUUID -> "d1624fd5-0b2b-4821-8b6e-5a0b7f99cd77"]},Open],ExpressionUUID -> "0eb591b7-2ae8-4d62-9b18-3a9c72d1c531"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox["D3F",FontSize -> 18,FontWeight -> Bold],StyleBox["(",FontSize -> 18,
+FontWeight -> Bold],StyleBox["Xss",FontSize -> 18,FontWeight -> Bold],StyleBox[RowBox[
+{StyleBox[",",FontSize -> 18,FontWeight -> Bold],StyleBox[" ",FontSize -> 18,FontWeight -> Bold]}]],StyleBox[
+"ATOT",FontSize -> 18,FontWeight -> Bold],StyleBox[")",FontSize -> 18,FontWeight -> Bold]}],
+"Subtitle",ExpressionUUID -> "d83d8b86-998c-4ab2-9304-97ea375f17cb"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"D3Fa"," ","="," ",RowBox[{RowBox[{RowBox[{"D","[",RowBox[
+{RowBox[{"eqnAPP","[","APP","]"}],",",RowBox[{"{",RowBox[{"APP",",","3"}],"}"}]}],"]"}],"/.","ssbp"}],"/.","ATOTp"}]}]],
+"Input",CellLabel -> "In[29]:= ",ExpressionUUID -> "f0f5a86d-6903-41a9-ad56-a293592f6712"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"{",RowBox[{"-","0.0026299660246550047`"}],"}"}],"}"}],StandardForm],
+"Output",CellLabel -> "Out[29]= ",ExpressionUUID -> "9e4e0feb-174f-414d-9b3b-e2486f25a443"]},
+Open],ExpressionUUID -> "07793803-752b-4aa1-ba46-670770ac42cb"]},Open],ExpressionUUID -> "48e39433-5e53-427d-a571-cebcac12f9ae"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox["(",FontSize -> 18,FontWeight -> Bold],StyleBox["V",FontSize -> 18,
+FontWeight -> Bold],StyleBox[RowBox[{StyleBox[",",FontSize -> 18,FontWeight -> Bold],StyleBox[
+" ",FontSize -> 18,FontWeight -> Bold]}]],StyleBox["V",FontSize -> 18,FontWeight -> Bold],StyleBox[
+",",FontSize -> 18,FontWeight -> Bold],StyleBox["V",FontSize -> 18,FontWeight -> Bold],StyleBox[
+")",FontSize -> 18,FontWeight -> Bold]}],"Subtitle",ExpressionUUID -> "52159b18-b998-411b-bb81-84444b3e835e"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"VVV"," ","="," ",RowBox[{"KroneckerProduct","[",RowBox[{"V",",","V",",","V"}],"]"}]}]],
+"Input",CellLabel -> "In[30]:= ",ExpressionUUID -> "4c16bc5a-0aa4-4e57-9d50-f0f5b4b5f7b4"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"{","1","}"}],"}"}],StandardForm],"Output",CellLabel -> "Out[30]= ",
+ExpressionUUID -> "0d5eae0e-7a55-4fe7-a9b3-74504bb7f6ee"]},Open],ExpressionUUID -> "3cc632ad-6d84-4ff8-afc6-28177c00e282"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"D3FVVV"," ","="," ",RowBox[{"D3Fa",".","VVV"}]}]],"Input",
+CellLabel -> "In[31]:= ",ExpressionUUID -> "142ea1bf-ccd2-438b-983b-e82e210ba9b3"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"{",RowBox[{"-","0.0026299660246550047`"}],"}"}],"}"}],StandardForm],
+"Output",CellLabel -> "Out[31]= ",ExpressionUUID -> "8215b696-381e-47a3-b8f8-09f5c01cbef2"]},
+Open],ExpressionUUID -> "429ec574-42ab-4a78-84a5-adb2c2d48093"]},Open],ExpressionUUID -> "5bee5384-ec94-4564-93f1-2fe7f4520e23"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox["Condition",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[
+0,0,1,1]],StyleBox[RowBox[{StyleBox[":",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[
+0,0,1,1]],StyleBox[" ",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[0,
+0,1,1]],StyleBox[" ",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[0,0,
+1,1]]}]],StyleBox["WT",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[0,
+0,1,1]],StyleBox[".",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[0,0,
+1,1]],StyleBox["Fp",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[0,0,1,
+1]],StyleBox["(",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[0,0,1,1]],StyleBox[
+"Xss",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[0,0,1,1]],StyleBox[
+RowBox[{StyleBox[",",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[0,0,
+1,1]],StyleBox[" ",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[0,0,1,
+1]]}]],StyleBox["ATOT",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[0,
+0,1,1]],StyleBox[RowBox[{StyleBox[")",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[
+0,0,1,1]],StyleBox[" ",FontSize -> 18,FontWeight -> Bold,FontColor -> RGBColor[0,
+0,1,1]]}]]}],"Subtitle",ExpressionUUID -> "5951cdee-012d-4450-bff7-63230479692c"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"WTFp"," ","="," ",RowBox[{RowBox[{"Transpose","[","W","]"}],".","Fr0eq"}]}]],
+"Input",CellLabel -> "In[32]:= ",ExpressionUUID -> "62dc8834-7fb5-4915-bf1d-d899c4600fe1"],Cell[
+BoxData[
+RowBox[{"{","4.402839970341459`*^-12","}"}],StandardForm],"Output",CellLabel -> "Out[32]= ",
+ExpressionUUID -> "93c8993c-b75a-4c2f-ac99-d78f5cc21a1d"]},Open],ExpressionUUID -> "921baf45-c879-4142-8ba1-23ef91fe2fdb"]},
+Open],ExpressionUUID -> "4f3b9f7e-1c10-42ca-980c-05d6ce1441f5"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox["Condition",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox[RowBox[
+{StyleBox[":",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]],StyleBox[" ",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox[" ",
+FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]]}]],StyleBox["WT",FontSize -> 18,FontWeight -> Bold,
+FontSlant -> Plain,FontVariations -> {Underline -> False},FontColor -> RGBColor[0,
+0,1,1]],StyleBox[RowBox[{StyleBox[".",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox["[",
+FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]]}]],StyleBox["D2F",FontSize -> 18,FontWeight -> Bold,
+FontSlant -> Plain,FontVariations -> {Underline -> False},FontColor -> RGBColor[0,
+0,1,1]],StyleBox["(",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]],StyleBox["Xss",FontSize -> 18,FontWeight -> Bold,
+FontSlant -> Plain,FontVariations -> {Underline -> False},FontColor -> RGBColor[0,
+0,1,1]],StyleBox[RowBox[{StyleBox[",",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox[" ",
+FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]]}]],StyleBox["ATOT",FontSize -> 18,FontWeight -> Bold,
+FontSlant -> Plain,FontVariations -> {Underline -> False},FontColor -> RGBColor[0,
+0,1,1]],StyleBox[RowBox[{StyleBox[")",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox["(",
+FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]]}]],StyleBox["V",FontSize -> 18,FontWeight -> Bold,
+FontSlant -> Plain,FontVariations -> {Underline -> False},FontColor -> RGBColor[0,
+0,1,1]],StyleBox[RowBox[{StyleBox[",",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox[" ",
+FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]]}]],StyleBox["V",FontSize -> 18,FontWeight -> Bold,
+FontSlant -> Plain,FontVariations -> {Underline -> False},FontColor -> RGBColor[0,
+0,1,1]],StyleBox[RowBox[{StyleBox[")",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox["]",
+FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]],StyleBox[" ",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]]}]]}],"Subtitle",
+ExpressionUUID -> "7825b6e1-eea9-4212-8a5e-d873b1247e98"],Cell[
+CellGroupData[{Cell[
+BoxData[
+RowBox[{"WTD2FVV"," ","="," ",RowBox[{RowBox[{"Transpose","[","W","]"}],".","D2FVV"}]}]],
+"Input",CellLabel -> "In[33]:= ",ExpressionUUID -> "34acf26f-35fd-4714-81d1-2f19362a2aad"],Cell[
+BoxData[
+RowBox[{"{","0.007597667359879878`","}"}],StandardForm],"Output",CellLabel -> "Out[33]= ",
+ExpressionUUID -> "782b6ec3-f745-49bd-8eb3-6f7cdcf4e433"]},Open],ExpressionUUID -> "15eba06f-3443-4d29-a46c-11969015d5b7"]},
+Open],ExpressionUUID -> "7ae4fe01-4da2-4077-b0d7-7cbdcaa47dc1"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox["Condition",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox[RowBox[
+{StyleBox[":",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]],StyleBox[" ",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox[" ",
+FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]]}]],StyleBox["WT",FontSize -> 18,FontWeight -> Bold,
+FontSlant -> Plain,FontVariations -> {Underline -> False},FontColor -> RGBColor[0,
+0,1,1]],StyleBox[RowBox[{StyleBox[".",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox["[",
+FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]]}]],StyleBox["DFp",FontSize -> 18,FontWeight -> Bold,
+FontSlant -> Plain,FontVariations -> {Underline -> False},FontColor -> RGBColor[0,
+0,1,1]],StyleBox["(",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]],StyleBox["Xss",FontSize -> 18,FontWeight -> Bold,
+FontSlant -> Plain,FontVariations -> {Underline -> False},FontColor -> RGBColor[0,
+0,1,1]],StyleBox[RowBox[{StyleBox[",",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox[" ",
+FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]]}]],StyleBox["ATOT",FontSize -> 18,FontWeight -> Bold,
+FontSlant -> Plain,FontVariations -> {Underline -> False},FontColor -> RGBColor[0,
+0,1,1]],StyleBox[")",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]],StyleBox["V",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]],StyleBox[RowBox[
+{StyleBox["]",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,FontVariations -> {Underline -> False},
+FontColor -> RGBColor[0,0,1,1]],StyleBox[" ",FontSize -> 18,FontWeight -> Bold,FontSlant -> Plain,
+FontVariations -> {Underline -> False},FontColor -> RGBColor[0,0,1,1]]}]]}],"Subtitle",
+ExpressionUUID -> "3ad6d756-1cc4-40f6-87c5-744c6e39f372"],Cell[
+CellGroupData[{Cell[
+BoxData[
+RowBox[{"WTFr1V"," ","="," "," ",RowBox[{RowBox[{"Transpose","[","W","]"}],".","Fr1V"}]}]],
+"Input",CellLabel -> "In[34]:= ",ExpressionUUID -> "74a6c073-c2cc-42ad-bb65-eda2307a1544"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"{","0.00018636837492153247`","}"}],"}"}],StandardForm],"Output",
+CellLabel -> "Out[34]= ",ExpressionUUID -> "11599d97-afed-4b91-b2a0-ba9b436a3da6"]},
+Open],ExpressionUUID -> "05147801-f8a3-43ac-83ce-d394d34e46ea"]},Open],ExpressionUUID -> "c20a33be-db69-4bc9-83a8-b34a70d7a73a"],Cell[
+CellGroupData[
+{Cell[
+TextData[{StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["Condition",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[RowBox[{StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[
+":",FontColor -> RGBColor[0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[" ",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[" ",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold]}]],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["WT",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[RowBox[{StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[
+".",FontColor -> RGBColor[0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["[",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold]}]],StyleBox[RowBox[{StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[
+"D3",FontColor -> RGBColor[0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["F",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold]}]],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["(",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["Xss",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[RowBox[{StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[
+",",FontColor -> RGBColor[0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[" ",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold]}]],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["ATOT",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[RowBox[{StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[
+")",FontColor -> RGBColor[0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["(",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold]}]],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["V",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[RowBox[{StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[
+",",FontColor -> RGBColor[0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[" ",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold]}]],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["V",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[",",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["V",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[RowBox[{StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[
+")",FontColor -> RGBColor[0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox["]",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold],StyleBox[StyleBox[StyleBox[StyleBox[StyleBox[" ",FontColor -> RGBColor[
+0,0,1,1]],FontSize -> 18],FontSlant -> Plain],FontVariations -> {Underline -> False}],
+FontWeight -> Bold]}]]}],"Subtitle",ExpressionUUID -> "71775b4c-1be2-4d05-84d7-9333f32e8f6d"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"WTD3FVVV"," "," ","="," ",RowBox[{RowBox[{RowBox[{RowBox[
+{"Transpose","[","W","]"}],".","D3FVVV"}],"/.","ssbp"}],"/.","ATOTp"}]}]],"Input",
+CellLabel -> "In[35]:= ",ExpressionUUID -> "beb706cc-0713-4913-9753-2cfb3222112c"],Cell[
+BoxData[
+RowBox[{"{",RowBox[{"{",RowBox[{"{",RowBox[{"-","0.0026299660246550047`"}],"}"}],"}"}],"}"}],
+StandardForm],"Output",CellLabel -> "Out[35]= ",ExpressionUUID -> "582fbafa-571d-4e4c-b1cf-bae7d560eaac"]},
+Open],ExpressionUUID -> "1c3ad043-f1cf-4909-97a6-804742d1c761"]},Open],ExpressionUUID -> "c9b0dc9c-696d-4e58-8581-bc1cd7df167f"]},
+Open],ExpressionUUID -> "49a8cf09-65a2-4e2a-8b0e-6c12950e4572"]},StyleDefinitions -> FrontEnd`FileName[
+{"Report"},"StandardReport.nb",CharacterEncoding -> "UTF-8"],WindowSize -> {1440,741.75`},
+WindowMargins -> {{-6,Automatic},{Automatic,-6}},FrontEndVersion -> "14.3 for Wolfram Cloud 1.75 (December 9, 2025)",
+Magnification -> Times[1.2`,Inherited],ExpressionUUID -> "d98a45bc-ebd1-fa4f-b56a-68ca9c60ce46"]

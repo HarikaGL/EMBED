@@ -1,0 +1,110 @@
+
+###############################################################
+# Dual Phosphorylation–Dephosphorylation (PdP) Model
+# Full model XPP-AUTO Implementation
+#
+# This XPP-AUTO model implements the reduced two-dimensional
+# phosphorylation--dephosphorylation (PdP) system used for
+# numerical continuation and bifurcation analysis. By selecting
+# the appropriate kinetic parameter set (k4 and km5), the model
+# generates the bifurcation diagrams corresponding to:
+#
+#   • Figure 3 (Panel A)
+#   • Figure 4 (Panel A)
+#   • Figure 5 (Panel A)
+#   • Figure 6 (Panels A and B)
+#
+# Development Environment
+# -----------------------
+# XPP-AUTO Version : 8.0
+###############################################################
+############# Present case ###############
+
+par ATOT=0.1
+par KTOT= 100
+par PTOT=100
+par k1=0.02, k11=1
+par k2=0.01
+par k3=0.0024, k33=1
+par k55=1
+par k6=0.01
+par k7=0.0024, k77=1
+par k8=0.2
+
+######### SN (Figure 3-A)##################
+par k4=0.21
+par k5=0.198
+######### Transcritical + SN (Figure 4-A)##################
+#par k4=0.2
+#par k5=0.198
+######### PF (Figure 5-A)##################
+#par k4=0.2
+#par k5=0.01997
+######### Transcritical + SN (Figure 6-A)##################
+#par k4=0.2
+#par k5=60 
+######### Transcritical + SN (Figure 6-B)##################
+#par k4=0.2
+#par k5=40 
+########### Conservation relationship ##############################
+A = ATOT-(AP + APP + AK + APK + APPC + APC)
+K= KTOT-(AK + APK)
+P= PTOT-(APPC + APC)
+
+#################### rates #########################################
+
+
+## R1: A + K <---k1/k11--> AK
+## R2: AK ---k2---> AP + K
+## R3: AP + K <---k3/k33--> APK
+## R4: APK --k4---> APP + K
+## R5: APP + P <---k5/k55---> APPC
+## R6: APPC --- k6----> AP + P
+## R7: AP <---- k7/k77---> APC 
+## R8: APC ---k8 ---> A + P
+
+
+v1=k1*A*K-k11*AK
+v2=k2*AK
+v3=k3*AP*K-k33*APK
+v4=k4*APK 
+v5=k5*APP*P-k55*APPC
+v6=k6*APPC
+v7=k7*AP*P-k77*APC
+v8=k8*APC
+
+############# ODE ###########################
+
+AP'=v2-v3+v6-v7
+APP'=v4-v5
+AK'=v1-v2
+APK'=v3-v4
+APPC'=v5-v6
+APC'=v7-v8
+ 
+
+#A'=-v1+ v8
+#K'=-v1+v2-v3+v4
+#P'=-v5+v6-v7+v8
+####################### Auxillary variables #########
+#auxiliaries
+aux A=A
+aux K=K
+aux P=P
+
+aux Atotal = A +(AP+APP+AK+APK+APPC+APC)
+aux Ktotal = K+(AK-APK)
+aux Ptotal = P+(APPC+APC)
+
+####################################################
+
+#AUTO settings
+@ meth=Stiff,dtmax=0.05,dt=0.01,total=1500,maxstor=100000, bounds=1000000
+@ dsmax=1e-1, dsmin=1e-3, ds=1e-1, ntst=30, nmax=10000, npr=20
+@ parmin=-0.01, parmax=1000, autovar=APP
+@ autoxmin=0, autoxmax=1000, autoymin=0,autoymax=500
+@ nplot=2,yp1=AP,yp2=APP,xp=T,xlo=0,ylo=0, xhigh=1500, yhigh=2
+
+
+
+done

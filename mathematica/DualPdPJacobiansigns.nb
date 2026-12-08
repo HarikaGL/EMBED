@@ -1,0 +1,146 @@
+Notebook[{Cell[
+CellGroupData[{Cell[
+TextData[{"Mathematica"," ","notebook"," ","codes"}],
+"Section",ExpressionUUID -> "3ecf4f22-2cd3-43b2-b531-6e943f20720a"],Cell[
+CellGroupData[
+{Cell[
+TextData[{"Calculation"," ","of"," ","Jacobian"," ","for"," ","2D"," ","model"}],
+"Subsection",ExpressionUUID -> "3a9efebe-8bbd-432c-b4ae-02196f6eeb08"],Cell[
+TextData[
+{StyleBox["Rate",FontWeight -> Bold],StyleBox[" ",FontWeight -> Bold],StyleBox["equations",
+FontWeight -> Bold]}],"Text",ExpressionUUID -> "f658c47b-5fe8-4752-b39c-cbf151b62153"],Cell[
+BoxData[
+{RowBox[{RowBox[{"v1",":=",RowBox[{RowBox[{"(",RowBox[{"k2","*","KTOT","*",RowBox[
+{"A","/","km1"}]}],")"}],"/",RowBox[{"(",RowBox[{"1","+",RowBox[{RowBox[{"(",RowBox[
+{"ATOT","-","A","-","APP"}],")"}],"/","km3"}],"+",RowBox[{"A","/","km1"}]}],")"}]}]}],";"}],"\n",RowBox[
+{RowBox[{"v3",":=",RowBox[{RowBox[{"(",RowBox[{"k8","*","PTOT","*",RowBox[{RowBox[
+{"(",RowBox[{"ATOT","-","A","-","APP"}],")"}],"/","km7"}]}],")"}],"/",RowBox[{"(",RowBox[
+{"1","+",RowBox[{"APP","/","km5"}],"+",RowBox[{RowBox[{"(",RowBox[{"ATOT","-","A","-","APP"}],")"}],"/","km7"}]}],")"}]}]}],";"}],"\n",RowBox[
+{"v2",":=",RowBox[{RowBox[{"(",RowBox[{"k4","*","KTOT","*",RowBox[{RowBox[{"(",RowBox[
+{"ATOT","-","A","-","APP"}],")"}],"/","km3"}]}],")"}],"/",RowBox[{"(",RowBox[{"1","+",RowBox[
+{"A","/","km1"}],"+",RowBox[{RowBox[{"(",RowBox[{"ATOT","-","A","-","APP"}],")"}],"/","km3"}]}],")"}]}]}],"\n",RowBox[
+{"v4",":=",RowBox[{RowBox[{"(",RowBox[{"k6","*","PTOT","*",RowBox[{"APP","/","km5"}]}],")"}],"/",RowBox[
+{"(",RowBox[{"1","+",RowBox[{RowBox[{"(",RowBox[{"ATOT","-","A","-","APP"}],")"}],"/","km7"}],"+",RowBox[
+{"APP","/","km5"}]}],")"}]," "}]}]}],"Input",CellChangeTimes -> {3944370244.779154`,3944371585.755268`,{3944371677.9855156`,3944371683.0904236`}},
+CellLabel -> "In[1]:= ",ExpressionUUID -> "a420a38d-a88d-4292-9a5b-229714f3d6eb"],Cell[
+TextData[
+StyleBox["ODEs",FontWeight -> Bold]],"Text",ExpressionUUID -> "818bb7a1-a135-46ab-bb86-42cdf725a386"],Cell[
+CellGroupData[
+{Cell[
+BoxData[{RowBox[{RowBox[{"eqnAPP","[",RowBox[{"A_",",","APP_"}],"]"}]," ","=",RowBox[
+{RowBox[{"v2","-","v4"}]," ","//","Simplify"}]}],"\n",RowBox[{RowBox[{"eqnA","[",RowBox[
+{"A_",","," ","APP_"}],"]"}]," ","="," ",RowBox[{RowBox[{"v3","-","v1"}]," ","//","Simplify"}]}]}],
+"Input",CellLabel -> "In[5]:= ",ExpressionUUID -> "b775d06f-6e1b-4622-9e6c-9abc16966784"],Cell[
+BoxData[
+RowBox[{FractionBox[RowBox[{RowBox[{"(",RowBox[{"A","+","APP","-","ATOT"}],")"}]," ","k4"," ","km1"," ","KTOT"}],
+RowBox[{RowBox[{"km1"," ",RowBox[{"(",RowBox[{"APP","-","ATOT","-","km3"}],")"}]}],"+",RowBox[
+{"A"," ",RowBox[{"(",RowBox[{"km1","-","km3"}],")"}]}]}]],"+",FractionBox[RowBox[
+{"APP"," ","k6"," ","km7"," ","PTOT"}],RowBox[{RowBox[{"A"," ","km5"}],"+",RowBox[
+{"APP"," ",RowBox[{"(",RowBox[{"km5","-","km7"}],")"}]}],"-",RowBox[{"km5"," ",RowBox[
+{"(",RowBox[{"ATOT","+","km7"}],")"}]}]}]]}],StandardForm],"Output",CellLabel -> "Out[5]= ",
+ExpressionUUID -> "282e745a-2b6c-4b49-9831-795165c297b0"],Cell[
+BoxData[RowBox[{FractionBox[
+RowBox[{"A"," ","k2"," ","km3"," ","KTOT"}],RowBox[{RowBox[{"km1"," ",RowBox[{"(",RowBox[
+{"APP","-","ATOT","-","km3"}],")"}]}],"+",RowBox[{"A"," ",RowBox[{"(",RowBox[{"km1","-","km3"}],")"}]}]}]],"+",FractionBox[
+RowBox[{RowBox[{"(",RowBox[{"A","+","APP","-","ATOT"}],")"}]," ","k8"," ","km5"," ","PTOT"}],
+RowBox[{RowBox[{"A"," ","km5"}],"+",RowBox[{"APP"," ",RowBox[{"(",RowBox[{"km5","-","km7"}],")"}]}],"-",RowBox[
+{"km5"," ",RowBox[{"(",RowBox[{"ATOT","+","km7"}],")"}]}]}]]}],StandardForm],"Output",
+CellLabel -> "Out[6]= ",ExpressionUUID -> "07b512d0-5f42-4ab7-90c5-b1e33163d751"]},
+Open],ExpressionUUID -> "5258c92e-168f-48cc-a682-9b695824958e"],Cell[
+TextData[StyleBox[
+"Jacobian",FontWeight -> Bold]],"Text",ExpressionUUID -> "f5077678-3ca2-49ba-8cf6-9c1ec81331d9"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"J"," ","="," ",RowBox[{RowBox[{"{",RowBox[{RowBox[{"{",RowBox[
+{RowBox[{"D","[",RowBox[{RowBox[{"eqnA","[",RowBox[{"A",","," ","APP"}],"]"}],","," ","A"}],"]"}],","," ",RowBox[
+{"D","[",RowBox[{RowBox[{"eqnA","[",RowBox[{"A",",","APP"}],"]"}],","," ","APP"}],"]"}]}],"}"}],",",RowBox[
+{"{",RowBox[{RowBox[{"D","[",RowBox[{RowBox[{"eqnAPP","[",RowBox[{"A",","," ","APP"}],"]"}],","," ","A"}],"]"}],","," ",RowBox[
+{"D","[",RowBox[{RowBox[{"eqnAPP","[",RowBox[{"A",","," ","APP"}],"]"}],","," ","APP"}],"]"}]}],"}"}]}],"}"}]," ","//","MatrixForm"," "}]}]],
+"Input",CellLabel -> "In[7]:= ",ExpressionUUID -> "c900984c-76cb-4743-8886-17a4ff7b45e9"],Cell[
+BoxData[
+TagBox[RowBox[{"(","\[NoBreak]",GridBox[{{RowBox[{FractionBox[RowBox[{"k2"," ","km3"," ","KTOT"}],
+RowBox[{RowBox[{"km1"," ",RowBox[{"(",RowBox[{"APP","-","ATOT","-","km3"}],")"}]}],"+",RowBox[
+{"A"," ",RowBox[{"(",RowBox[{"km1","-","km3"}],")"}]}]}]],"-",FractionBox[RowBox[
+{"A"," ","k2"," ",RowBox[{"(",RowBox[{"km1","-","km3"}],")"}]," ","km3"," ","KTOT"}],
+SuperscriptBox[RowBox[{"(",RowBox[{RowBox[{"km1"," ",RowBox[{"(",RowBox[{"APP","-","ATOT","-","km3"}],")"}]}],"+",RowBox[
+{"A"," ",RowBox[{"(",RowBox[{"km1","-","km3"}],")"}]}]}],")"}],"2"]],"-",FractionBox[
+RowBox[{RowBox[{"(",RowBox[{"A","+","APP","-","ATOT"}],")"}]," ","k8"," ",SuperscriptBox[
+"km5","2"]," ","PTOT"}],SuperscriptBox[RowBox[{"(",RowBox[{RowBox[{"A"," ","km5"}],"+",RowBox[
+{"APP"," ",RowBox[{"(",RowBox[{"km5","-","km7"}],")"}]}],"-",RowBox[{"km5"," ",RowBox[
+{"(",RowBox[{"ATOT","+","km7"}],")"}]}]}],")"}],"2"]],"+",FractionBox[RowBox[{"k8"," ","km5"," ","PTOT"}],
+RowBox[{RowBox[{"A"," ","km5"}],"+",RowBox[{"APP"," ",RowBox[{"(",RowBox[{"km5","-","km7"}],")"}]}],"-",RowBox[
+{"km5"," ",RowBox[{"(",RowBox[{"ATOT","+","km7"}],")"}]}]}]]}],RowBox[{RowBox[{"-",FractionBox[
+RowBox[{"A"," ","k2"," ","km1"," ","km3"," ","KTOT"}],SuperscriptBox[RowBox[{"(",RowBox[
+{RowBox[{"km1"," ",RowBox[{"(",RowBox[{"APP","-","ATOT","-","km3"}],")"}]}],"+",RowBox[
+{"A"," ",RowBox[{"(",RowBox[{"km1","-","km3"}],")"}]}]}],")"}],"2"]]}],"-",FractionBox[
+RowBox[{RowBox[{"(",RowBox[{"A","+","APP","-","ATOT"}],")"}]," ","k8"," ","km5"," ",RowBox[
+{"(",RowBox[{"km5","-","km7"}],")"}]," ","PTOT"}],SuperscriptBox[RowBox[{"(",RowBox[
+{RowBox[{"A"," ","km5"}],"+",RowBox[{"APP"," ",RowBox[{"(",RowBox[{"km5","-","km7"}],")"}]}],"-",RowBox[
+{"km5"," ",RowBox[{"(",RowBox[{"ATOT","+","km7"}],")"}]}]}],")"}],"2"]],"+",FractionBox[
+RowBox[{"k8"," ","km5"," ","PTOT"}],RowBox[{RowBox[{"A"," ","km5"}],"+",RowBox[{"APP"," ",RowBox[
+{"(",RowBox[{"km5","-","km7"}],")"}]}],"-",RowBox[{"km5"," ",RowBox[{"(",RowBox[{"ATOT","+","km7"}],")"}]}]}]]}]},{RowBox[
+{FractionBox[RowBox[{"k4"," ","km1"," ","KTOT"}],RowBox[{RowBox[{"km1"," ",RowBox[
+{"(",RowBox[{"APP","-","ATOT","-","km3"}],")"}]}],"+",RowBox[{"A"," ",RowBox[{"(",RowBox[
+{"km1","-","km3"}],")"}]}]}]],"-",FractionBox[RowBox[{RowBox[{"(",RowBox[{"A","+","APP","-","ATOT"}],")"}]," ","k4"," ","km1"," ",RowBox[
+{"(",RowBox[{"km1","-","km3"}],")"}]," ","KTOT"}],SuperscriptBox[RowBox[{"(",RowBox[
+{RowBox[{"km1"," ",RowBox[{"(",RowBox[{"APP","-","ATOT","-","km3"}],")"}]}],"+",RowBox[
+{"A"," ",RowBox[{"(",RowBox[{"km1","-","km3"}],")"}]}]}],")"}],"2"]],"-",FractionBox[
+RowBox[{"APP"," ","k6"," ","km5"," ","km7"," ","PTOT"}],SuperscriptBox[RowBox[{"(",RowBox[
+{RowBox[{"A"," ","km5"}],"+",RowBox[{"APP"," ",RowBox[{"(",RowBox[{"km5","-","km7"}],")"}]}],"-",RowBox[
+{"km5"," ",RowBox[{"(",RowBox[{"ATOT","+","km7"}],")"}]}]}],")"}],"2"]]}],RowBox[
+{RowBox[{"-",FractionBox[RowBox[{RowBox[{"(",RowBox[{"A","+","APP","-","ATOT"}],")"}]," ","k4"," ",SuperscriptBox[
+"km1","2"]," ","KTOT"}],SuperscriptBox[RowBox[{"(",RowBox[{RowBox[{"km1"," ",RowBox[
+{"(",RowBox[{"APP","-","ATOT","-","km3"}],")"}]}],"+",RowBox[{"A"," ",RowBox[{"(",RowBox[
+{"km1","-","km3"}],")"}]}]}],")"}],"2"]]}],"+",FractionBox[RowBox[{"k4"," ","km1"," ","KTOT"}],
+RowBox[{RowBox[{"km1"," ",RowBox[{"(",RowBox[{"APP","-","ATOT","-","km3"}],")"}]}],"+",RowBox[
+{"A"," ",RowBox[{"(",RowBox[{"km1","-","km3"}],")"}]}]}]],"-",FractionBox[RowBox[
+{"APP"," ","k6"," ",RowBox[{"(",RowBox[{"km5","-","km7"}],")"}]," ","km7"," ","PTOT"}],
+SuperscriptBox[RowBox[{"(",RowBox[{RowBox[{"A"," ","km5"}],"+",RowBox[{"APP"," ",RowBox[
+{"(",RowBox[{"km5","-","km7"}],")"}]}],"-",RowBox[{"km5"," ",RowBox[{"(",RowBox[{"ATOT","+","km7"}],")"}]}]}],")"}],
+"2"]],"+",FractionBox[RowBox[{"k6"," ","km7"," ","PTOT"}],RowBox[{RowBox[{"A"," ","km5"}],"+",RowBox[
+{"APP"," ",RowBox[{"(",RowBox[{"km5","-","km7"}],")"}]}],"-",RowBox[{"km5"," ",RowBox[
+{"(",RowBox[{"ATOT","+","km7"}],")"}]}]}]]}]}},RowSpacings -> 1,ColumnSpacings -> 1,
+RowAlignments -> Baseline,ColumnAlignments -> Center],"\[NoBreak]",")"}],Function[
+BoxForm`e$,MatrixForm[BoxForm`e$]]],StandardForm],"Output",CellLabel -> "Out[7]//MatrixForm= ",
+ExpressionUUID -> "fa6817f1-642f-4c0a-b75d-e4a442663fc3"]},Open],ExpressionUUID -> "c432a354-2c24-416c-a0cc-ad55877ed02d"],Cell[
+TextData[
+{StyleBox["Parameter",FontWeight -> Bold],StyleBox[" ",FontWeight -> Bold],StyleBox[
+"values",FontWeight -> Bold],StyleBox[RowBox[{StyleBox[" ",FontWeight -> Bold],StyleBox[
+"(",FontWeight -> Plain]}]],StyleBox["any",FontWeight -> Plain],StyleBox[" ",FontWeight -> Plain],StyleBox[
+"choice",FontWeight -> Plain],StyleBox[" ",FontWeight -> Plain],StyleBox["of",FontWeight -> Plain],StyleBox[
+" ",FontWeight -> Plain],StyleBox["parameters",FontWeight -> Plain],StyleBox[" ",
+FontWeight -> Plain],StyleBox["can",FontWeight -> Plain],StyleBox[" ",FontWeight -> Plain],StyleBox[
+"be",FontWeight -> Plain],StyleBox[" ",FontWeight -> Plain],StyleBox["selected",FontWeight -> Plain],StyleBox[
+")",FontWeight -> Plain]}],"Text",ExpressionUUID -> "37039937-6dc5-4bc8-b380-ca2ba22813c1"],Cell[
+BoxData[
+{RowBox[{RowBox[{"KTOT","=","100"}],";"," ",RowBox[{"PTOT","=","100"}],";"," ",RowBox[
+{"ATOT"," ","="," ","2"}],";"}],"\n",RowBox[{RowBox[{"km1","=","50.5"}],";"," ",RowBox[
+{"km3","=","500"}],";"," ",RowBox[{"km7","=","500"}],";"," ",RowBox[{"k2","=","0.01"}],";"," ",RowBox[
+{"k6","=","0.01"}],";"," ",RowBox[{"k8","=","0.2"}],";"," ",RowBox[{"k4"," ","="," ","0.3"}],";"," ",RowBox[
+{"km5"," ","="," ","30"}],";"}]}],"Input",CellLabel -> "In[8]:= ",ExpressionUUID -> "9579f064-5690-42f4-a39f-0d1945b0b50d"],Cell[
+BoxData[
+{RowBox[{RowBox[{"ssA"," ","="," ",RowBox[{"Solve","[",RowBox[{RowBox[{"A","==","10"}],",","A"}],"]"}]}],";"}],"\n",RowBox[
+{RowBox[{"ssAPP"," ","="," ",RowBox[{"Solve","[",RowBox[{RowBox[{"APP","==","14"}],",","APP"}],"]"}]}],";"}]}],
+"Input",CellLabel -> "In[10]:= ",ExpressionUUID -> "5d81eca4-e3d6-48c5-a526-6ca9caf8d5eb"],Cell[
+TextData[
+{StyleBox["Substitution",FontWeight -> Bold],StyleBox[" ",FontWeight -> Bold],StyleBox[
+"of",FontWeight -> Bold],StyleBox[" ",FontWeight -> Bold],StyleBox["values",FontWeight -> Bold],StyleBox[
+" ",FontWeight -> Bold],StyleBox["into",FontWeight -> Bold],StyleBox[" ",FontWeight -> Bold],StyleBox[
+"the",FontWeight -> Bold],StyleBox[" ",FontWeight -> Bold],StyleBox["Jacobian",FontWeight -> Bold],StyleBox[
+" ",FontWeight -> Bold],StyleBox["for",FontWeight -> Bold],StyleBox[" ",FontWeight -> Bold],StyleBox[
+"signs",FontWeight -> Bold]}],"Text",ExpressionUUID -> "64e60d4a-202b-45b8-90f2-0dcfe6789806"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"Jsubs"," ","="," ",RowBox[{RowBox[{RowBox[{"J","/.","ssA"}],"/.","ssAPP"}]," ","//","MatrixForm"}]}]],
+"Input",CellLabel -> "In[12]:= ",ExpressionUUID -> "f32b0caa-bed5-4a9e-a711-3469d2d62c71"],Cell[
+BoxData[
+TagBox[RowBox[{"(","\[NoBreak]",GridBox[{{TagBox[RowBox[{"(","\[NoBreak]",GridBox[
+{{RowBox[{"-","0.0434979426109125`"}],RowBox[{"-","0.014790273882880399`"}]},{RowBox[
+{"-","0.034808554290541985`"}],RowBox[{"-","0.07018020223327755`"}]}},RowSpacings -> 1,
+ColumnSpacings -> 1,RowAlignments -> Baseline,ColumnAlignments -> Center],"\[NoBreak]",")"}],
+Function[BoxForm`e$,MatrixForm[BoxForm`e$]]]}},RowSpacings -> 1,ColumnSpacings -> 1,
+RowAlignments -> Baseline,ColumnAlignments -> Center],"\[NoBreak]",")"}],Function[
+BoxForm`e$,MatrixForm[BoxForm`e$]]],StandardForm],"Output",CellLabel -> "Out[12]//MatrixForm= ",
+ExpressionUUID -> "988e15ea-caaf-4fcf-bd3e-63cce479876c"]},Open],ExpressionUUID -> "8bc0fda6-bdff-4e53-a525-3622b463f977"]},
+Open],ExpressionUUID -> "d1ded49e-be25-478d-9cab-bed8a4dde370"]},Open],ExpressionUUID -> "fee3aab9-0e66-4118-b00d-36b4e9b88338"]},
+StyleDefinitions -> "Default.nb",FrontEndVersion -> "14.3 for Wolfram Cloud 1.75 (December 9, 2025)"]

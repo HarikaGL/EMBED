@@ -1,0 +1,89 @@
+###############################################################
+# Dual Phosphorylation–Dephosphorylation (PdP) Model
+# Two-Dimensional (2D) XPP-AUTO Implementation
+#
+# This XPP-AUTO model implements the reduced two-dimensional
+# phosphorylation--dephosphorylation (PdP) system used for
+# numerical continuation and bifurcation analysis. By selecting
+# the appropriate kinetic parameter set (k4 and km5), the model
+# generates the bifurcation diagrams corresponding to:
+#
+#   • Figure 3 (Panel B)
+#   • Figure 4 (Panel B)
+#   • Figure 5 (Panel B)
+#   • Figure 6 (Panels C and D)
+#
+# Development Environment
+# -----------------------
+# XPP-AUTO Version : 8.0
+###############################################################
+
+par ATOT=0.1
+par KTOT=100
+par PTOT=100
+
+par km1=50.5
+par km3=500
+par k2=0.01
+par km7=500
+par k6=0.01
+par k8=0.2
+
+######### SN (Figure 3-B)##################
+par k4=0.21
+par km5=5.1
+######### Transcritical + SN (Figure 4-B)##################
+#par k4=0.2
+#par km5=5.1
+######### PF (Figure 5-B)##################
+#par k4=0.2
+#par km5=50.58
+######### Transcritical + SN (Figure 6-C)##################
+#par k4=0.2
+#par km5=60 
+######### Transcritical + SN (Figure 6-D)##################
+#par k4=0.2
+#par km5=40 
+########### Conservation relationship ##############################
+
+AP = ATOT-(A + APP)
+
+#################### rates #########################################
+
+
+## R1: A + K <---k1/k11--> AK
+## R2: AK ---k2---> AP + K
+## R3: AP + K <---k3/k33--> APK
+## R4: APK --k4---> APP + K
+## R5: APP + P <---k5/k55---> APPC
+## R6: APPC --- k6----> AP + P
+## R7: AP <---- k7/k77---> APC 
+## R8: APC ---k8 ---> A + P
+
+
+r1 = (k2*KTOT*A/km1)/(1 + A/km1 + (ATOT-A-APP)/km3)
+r2 = (k4*KTOT*(ATOT-A-APP)/km3)/(1+ A/km1 + (ATOT-A-APP)/km3)
+
+r3 = (k8*PTOT*(ATOT-A-APP)/km7)/(1+  (ATOT-A-APP)/km7+ APP/km5)
+r4 = (k6*PTOT*APP/km5)/(1+ (ATOT-A-APP)/km7+ APP/km5)
+
+############# ODE ###########################
+
+  A'=r3-r1
+APP'=r2-r4
+ 
+####################################################
+
+
+#AUTO settings
+@ meth=Stiff,dtmax=0.05,dt=0.01,total=1500,maxstor=100000, bounds=1000000
+@ dsmax=1e-1, dsmin=1e-3, ds=1e-1, ntst=40, nmax=10000, npr=30,
+@ parmin=-0.01, parmax=200, autovar=APP
+@ autoxmin=0,autoxmax=200,autoymin=0, autoymax=100 
+@ nplot=2,xp=t,yp1=A,yp2=APP,xlo=0,ylo=0,xhigh=1500,yhigh=2
+#@ nplot=2,xp=APP,yp1=A,xlo=0,ylo=0,xhigh=100,yhigh=100
+
+ 
+
+
+done

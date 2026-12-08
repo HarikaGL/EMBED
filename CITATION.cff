@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use EMBED, please cite the article below."
+license: MIT
+title: "EMBED: Ensemble MATCONT-Based Detection and Classification of Bifurcations"
+authors:
+  - family-names: Harika
+    given-names: Guturu L.
+    affiliation: "Center for Computational Biology, Department of Computational Biology, IIIT-Delhi"
+  - family-names: Sriram
+    given-names: Krishnamachari
+    affiliation: "Department of Computational Biology, IIIT-Delhi"
+    orcid: "https://orcid.org/0000-0002-0362-0956"
+preferred-citation:
+  type: article
+  title: "EMBED: Ensemble MATCONT-Based Detection and Classification of Bifurcations in Dual Phosphorylation–Dephosphorylation Reaction Networks"
+  authors:
+    - family-names: Harika
+      given-names: Guturu L.
+    - family-names: Sriram
+      given-names: Krishnamachari
+  journal: "ACS Omega"
+  year: 2026
+  volume: 11
+  issue: 38
+  start: 57307
+  end: 57331
+  doi: "10.1021/acsomega.6c05467"
